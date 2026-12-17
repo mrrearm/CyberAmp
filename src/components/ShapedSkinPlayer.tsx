@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Move } from 'lucide-react';
 import { MindZoneConfig, SkinConfig } from '../types/player';
+import { CyberEyesCanvas } from './CyberEyesCanvas';
 import { CyberMindCanvas } from './CyberMindCanvas';
 
 interface ShapedSkinPlayerProps {
@@ -351,6 +352,22 @@ export function ShapedSkinPlayer({
             aria-hidden="true"
             className="absolute inset-0 z-20 w-full h-full pointer-events-none mix-blend-screen"
           />
+        )}
+
+        {/* Layer 4b: Animated Opening & Closing Cybernetic Eyes */}
+        {isDefaultSkin && (
+          <div
+            style={{ left: '20%', top: '59%', width: '60%', height: '14%' }}
+            className="absolute z-20 pointer-events-none"
+          >
+            <CyberEyesCanvas
+              isPlaying={isPlaying}
+              cyberPreset={mindZone.cyberPreset}
+              intensity={mindZone.intensity}
+              getAnalyserSnapshot={getAnalyserSnapshot}
+              className="w-full h-full"
+            />
+          </div>
         )}
 
         {/* Layer 5: Interactive Visor Controls directly on Prev / Play-Pause / Next */}
