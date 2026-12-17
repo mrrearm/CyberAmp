@@ -1,0 +1,6 @@
+{
+  "name": "MindAmp",
+  "description": "Riproduttore musicale stile Winamp per Windows con skin sagomata senza sfondo e mente interna animata con effetti cyberpunk reattivi all'audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
