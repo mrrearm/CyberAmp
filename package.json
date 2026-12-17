@@ -42,6 +42,7 @@
   "build": {
     "appId": "com.mindamp.player",
     "productName": "MindAmp",
+    "publish": null,
     "directories": {
       "output": "release"
     },
