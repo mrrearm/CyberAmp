@@ -2,6 +2,8 @@
   "name": "mindamp",
   "private": true,
   "version": "1.0.0",
+  "description": "MindAmp Windows 11 Cyberpunk Audio Player",
+  "author": "MindAmp",
   "type": "module",
   "main": "electron/main.cjs",
   "scripts": {
@@ -11,7 +13,7 @@
     "clean": "rm -rf dist server.js release",
     "lint": "tsc --noEmit",
     "electron": "electron .",
-    "dist:win": "vite build && electron-builder --win nsis portable"
+    "dist:win": "vite build && electron-builder --win nsis portable --publish never"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",
